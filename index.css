@@ -1,0 +1,90 @@
+div{
+    position: relative;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    display: inline-block;
+    transition: tranform 0.3s;
+    animation: div 5s linear infinite, colorchange 6s ease-in infinite;
+
+}
+.green{
+    animation: green 2s infinite;
+    transform: rotate(360);
+}
+@keyframes green{
+    0%{background: green;
+        transform:rotate(180)}
+    20%{background: skyblue;
+    transform:rotate(180)}
+    40%{background: purple;
+    transform:rotate(180)}
+    60%{background-: indigo;}
+    80%{background: red;}
+    100%{background: rgb(255, 166, 0);}
+
+}
+.blue{
+    animation: blue 2s infinite;
+    transform: rotate(360);
+}
+@keyframes  blue{
+    0%{background-color: skyblue;}
+    20%{background-color: purple;}
+    40%{background-color: indigo;}
+    60%{background-color: red;}
+    80%{background-color: rgb(255, 166, 0)}
+    100%{background-color: green
+}
+}
+.pink{
+   animation: pink 2s infinite;
+   transform: rotate(360);
+}
+@keyframes pink{
+     0%{background-color: purple;}
+    20%{background-color: indigo;}
+    40%{background-color: red;}
+    60%{background-color: rgb(255, 166, 0);}
+    80%{background-color: green}
+    100%{background-color: skyblue}
+}
+.violet{
+    animation: violet 2s infinite;
+    transform:rotate(180)
+} 
+@keyframes violet{
+     0%{background-color: indigo;}
+    20%{background-color: red;}
+    40%{background-color: rgb(255, 166, 0)}
+    60%{background-color: green;}
+    80%{background-color: skyblue}
+    100%{background-color: purple
+}
+}
+.red{
+    animation: red 2s infinite;
+    transform:rotate(180)
+}
+@keyframes red{
+     0%{background-color: red;}
+    20%{background-color: rgb(255, 166, 0)}
+    40%{background-color: green}
+    60%{background-color: skyblue}
+    80%{background-color: purple}
+    100%{background-color: indigo
+}
+}
+.yellow{
+    animation: yellow 2s infinite;
+    transform:rotate(180)
+}
+@keyframes yellow{
+     0%{background-color: rgb(255, 166, 0)}
+    20%{background-color: green}
+    40%{background-color: skyblue}
+    60%{background-color: purple}
+    80%{background-color: indigo}
+    100%{background-color: red
+}
+}
